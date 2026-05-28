@@ -1,0 +1,18 @@
+{
+  "appId": "com.agexpendedoras.app",
+  "appName": "AG Vending",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "hostname": "agexpendedoras.com.ar",
+    "allowNavigation": ["www.agexpendedoras.com.ar", "agexpendedoras.com.ar"]
+  },
+  "android": {
+    "buildOptions": {
+      "keystorePath": "C:\\vendingapp\\agvending.keystore",
+      "keystoreAlias": "agvending",
+      "keystorePassword": "123456",
+      "keystoreAliasPassword": "123456"
+    }
+  }
+}
